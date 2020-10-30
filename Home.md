@@ -4,4 +4,4 @@ Welcome to the UnrealDR wiki! Here you can find guides for the components that a
 
 The following components are currently included in UnrealDR:
 
-- [See Through Camera](https://github.com/Aschratt/UnrealDR/wiki/See-Through-Camera)
+- [Camera See Through](https://github.com/Aschratt/UnrealDR/wiki/Camera-See-Through) - enables access to stereo front-cameras of a VR HMD.
