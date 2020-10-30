@@ -10,6 +10,8 @@ The component works by capturing the HMD's camera frame buffer from for each eye
 
 To select a material that handles the processing of the camera images, select the *Camera See Through* component and search for *UnrealDR*, *Camera Stream* under the component details. The material can be set in the *Camera Image Material* property. If you just want to pass the camera images to the user's vision, you can select the `SeeThoughMaterial` from the plug-in contents.
 
+![Material Selection](https://github.com/Aschratt/UnrealDR/blob/main/docs/images/CameraSeeThrough/wiki/material_selection.jpg)
+
 ### Preview View-Frustum
 
 You can enable per-eye view frustum preview by enabling the `showFlags.CameraFrustums` from the console or by activating the setting for your editor viewport. To do this, select *Show*, *Advanced* and click *Camera Frustums* in your current viewport.
