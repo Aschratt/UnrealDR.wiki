@@ -1,0 +1,1 @@
+The `SeeThroughCameraComponent` allows you to use the front cameras of your Virtual Reality HMD to enable visual see-through (VST).
