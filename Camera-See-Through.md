@@ -8,6 +8,8 @@ The `CameraSeeThroughComponent` is typically attached to a `CameraComponent`. Fo
 
 The component works by capturing the HMD's camera frame buffer from for each eye and passing it to a material. This material is then assigned to each of the view planes, that are placed in front of the camera. The material can then use the textures to manipulate the image drawn for each eye. Note that the material is also responsible of drawing the correct image for each eye. 
 
+### Visual See Through
+
 To select a material that handles the processing of the camera images, select the *Camera See Through* component and search for *UnrealDR*, *Camera Stream* under the component details. The material can be set in the *Camera Image Material* property. If you just want to pass the camera images to the user's vision, you can select the `SeeThoughMaterial` from the plug-in contents.
 
 ![Material Selection](https://github.com/Aschratt/UnrealDR/blob/main/docs/images/CameraSeeThrough/wiki/material_selection.jpg)
