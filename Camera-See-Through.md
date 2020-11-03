@@ -12,7 +12,7 @@ To select a material that handles the processing of the camera images, select th
 
 ![Material Selection](https://github.com/Aschratt/UnrealDR/blob/main/docs/images/CameraSeeThrough/wiki/material_selection.jpg)
 
-### Chroma-Keying
+### Chroma Keying
 
 Of course, VST on itself does only allow for augmented reality, but not diminished reality. If you want to alter the user's vision, you have to decide which region of the image should be removed and how they should be replaced. There are different approaches to this. The most simplistic one, implemented by UnrealDR is *Chroma-Keying*, which looks for a color key and blends in a texture parameter in the detected region. To use chroma keying, instead of selecting the `SeeThrougMaterial` for the camera see through component, use the `ChromaKeyingMaterial`. If you want to have control over the color key or other parameters, you can create a material instance and use this instance instead. Most of the parameters used in the material are directly forwarded to the `Chroma_Key_Alpha` material node.
 
